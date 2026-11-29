@@ -19,16 +19,16 @@ Java Full Stack Developer at Accenture, focused on building scalable backend app
 
 ### 🛠️ Tech Stack
 
-**Languages**
+**Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,python,cpp" />
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,js" />
 </p>
 
 **Backend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,hibernate,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,nodejs,express,redis" />
 </p>
 
 **Frontend Development**
@@ -43,13 +43,19 @@ Java Full Stack Developer at Accenture, focused on building scalable backend app
   <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
 </p>
 
-**Messaging, Cloud & Tools**
+**Messaging & Streaming**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=rabbitmq,docker,aws,git,github,postman,idea,vscode" />
+  <img src="https://skillicons.dev/icons?i=rabbitmq,kafka" />
 </p>
 
-**Also working with:** Spring Security, Spring Data JPA, Eureka, Feign Client, API Gateway, REST APIs, Generative AI and RAG.
+**Cloud, DevOps & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,postman,idea,vscode" />
+</p>
+
+**Additional Technologies:** Spring Security, Spring Data JPA, Eureka, OpenFeign, API Gateway, Swagger, REST APIs, Generative AI and RAG.
 
 ---
 
@@ -89,15 +95,15 @@ A full-stack hospital management application focused on appointment booking and 
 
 ### 🤝 Connect With Me
 
-<p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/rishipooskuri" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/rishirao-dev" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
   <a href="mailto:rishiraopuskuri@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/rishirao">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
