@@ -22,7 +22,7 @@ Java Full Stack Developer at Accenture, focused on building scalable backend app
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,c,cpp,js" />
+  <img src="https://skillicons.dev/icons?i=java,js,python,cpp" />
 </p>
 
 **Backend Development**
@@ -46,7 +46,7 @@ Java Full Stack Developer at Accenture, focused on building scalable backend app
 **Messaging, Cloud & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=rabbitmq,docker,aws,git,github,postman,swagger,idea,vscode" />
+  <img src="https://skillicons.dev/icons?i=rabbitmq,docker,aws,git,github,postman,idea,vscode" />
 </p>
 
 **Also working with:** Spring Security, Spring Data JPA, Eureka, Feign Client, API Gateway, REST APIs, Generative AI and RAG.
