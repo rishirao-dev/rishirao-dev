@@ -1,107 +1,108 @@
-# Hi there, I'm Rishi Rao 👋
+# Hi, I'm Rishi Pooskuri 👋
 
-### Java Backend Developer | Spring Boot | Microservices | Full Stack Development
+### Java Full Stack Developer | Backend Engineering | Microservices
 
-I'm a software developer passionate about building scalable backend applications, REST APIs, and full-stack web applications. I enjoy solving problems, learning new technologies, and building practical projects.
-
----
-
-### 🚀 About Me
-
-- 🔭 I'm currently working on **Java Spring Boot applications, REST APIs, and full-stack projects.**
-- 🌱 I'm currently learning **Microservices Architecture, System Design, and Advanced Spring Boot.**
-- 👯 I'm looking to collaborate on **Java Backend, Spring Boot, and Full Stack projects.**
-- 🤔 I'm looking for help with **System Design, scalable backend architectures, and software engineering best practices.**
-- 💬 Ask me about **Java, Spring Boot, REST APIs, React, Node.js, and MongoDB.**
-- 📫 How to reach me: **[Your Email Address](mailto:your-email@example.com)**
-- 😄 Pronouns: **He/Him**
-- ⚡ Fun fact: **I enjoy turning ideas into working applications and understanding how things work behind the scenes.**
+Java Full Stack Developer at Accenture, focused on building scalable backend applications and distributed systems using Java, Spring Boot, and Microservices architecture. Interested in backend engineering, cloud technologies, and AI-integrated applications.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 👨‍💻 About Me
 
-**Programming Languages**
+- 💼 Advanced Associate Software Engineer at **Accenture**.
+- 🔭 Working on backend services and REST APIs using **Java and Spring Boot**.
+- 🌱 Exploring **Generative AI, Retrieval-Augmented Generation (RAG), and System Design**.
+- 🏗️ Interested in Microservices, distributed systems, and event-driven architecture.
+- 💬 Ask me about Java, Spring Boot, REST APIs, Microservices, and backend development.
+- 📫 Reach me at **[rishiraopuskuri@gmail.com](mailto:rishiraopuskuri@gmail.com)**.
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,js" />
 </p>
 
 **Backend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,maven" />
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,nodejs,express" />
 </p>
 
 **Frontend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,html,css" />
+  <img src="https://skillicons.dev/icons?i=react,tailwind,html,css" />
 </p>
 
 **Databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
 </p>
 
-**Tools & Platforms**
+**Messaging, Cloud & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode,docker,vercel" />
+  <img src="https://skillicons.dev/icons?i=rabbitmq,docker,aws,git,github,postman,swagger,idea,vscode" />
 </p>
+
+**Also working with:** Spring Security, Spring Data JPA, Eureka, Feign Client, API Gateway, REST APIs, Generative AI and RAG.
 
 ---
 
 ### 🚀 Featured Projects
 
-**SmartCourier**
-- Microservices-based backend application using Java and Spring Boot.
-- Multiple backend services with React frontend applications.
+**1. SmartCourier – Microservices Platform**
 
-**Library Management System**
-- REST API development using Spring Boot.
-- CRUD operations, service layers, controllers and exception handling.
+A distributed courier management platform with Admin, Agent, and Customer modules.
 
-**Learning Management System (LMS)**
-- RESTful API for managing courses, instructors, students and enrollments.
-- Structured backend architecture with CRUD operations.
+- Implemented service discovery using Netflix Eureka.
+- Developed inter-service communication using OpenFeign.
+- Built a centralized API Gateway.
+- Integrated RabbitMQ for asynchronous, event-driven communication.
+- Implemented authentication and role-based authorization using Spring Security.
+- Containerized services using Docker and documented APIs using Swagger.
 
-**MERN Stack Application**
-- Full-stack application using MongoDB, Express.js, React and Node.js.
-- Frontend and backend deployment using Vercel and Render.
+**2. OmSar – Hospital Management System**
+
+A full-stack hospital management application focused on appointment booking and scheduling.
+
+- Developed secure REST APIs using Node.js and Express.
+- Integrated backend services with a React frontend.
+- Built interfaces for patients and administrators.
+- Implemented appointment management workflows.
 
 ---
 
-### 📊 GitHub Statistics
+### 🎯 Areas of Interest
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rishirao&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishirao&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rishirao&theme=tokyonight&hide_border=true" />
-</p>
+- Backend Engineering
+- Microservices Architecture
+- Distributed Systems
+- Cloud Computing
+- Generative AI and RAG
 
 ---
 
 ### 🤝 Connect With Me
 
 <p>
-  <a href="https://github.com/rishirao">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="mailto:rishiraopuskuri@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="https://github.com/rishirao">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+  <i>Building, learning, and continuously improving as a software engineer.</i>
 </p>
